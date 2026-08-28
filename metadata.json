@@ -1,0 +1,6 @@
+{
+  "name": "GlucoGuía - Cuidado Diabético",
+  "description": "Aplicación integral para el cuidado de pacientes con diabetes con asistente IA en nutrición, ejercicio y bienestar, alertas de glucosa en tiempo real y diario de insulina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
